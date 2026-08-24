@@ -19,8 +19,8 @@ Se pide:
 - marcar que el paquete se ha pagado
 
 **Algunas pruebas**
-- preguntarle el precio al paquete, que contestará 500 o 150 según el destino a donde se envía
-- al inicio el paquete no está pago, luego de que se marca como pago ya sí lo está.
+- preguntarle el precio al paquete, que contestará 500 o 150 según el destino a donde se envía (Listo)
+- al inicio el paquete no está pago, luego de que se marca como pago ya sí lo está. (Listo)
 
 ### Saber si se puede entregar un paquete
 Determinar **si ese _paquete_ puede ser entregado por una _persona_ en un determinado _destino_**, teniendo en cuenta las siguientes reglas.
@@ -38,10 +38,10 @@ Determinar **si ese _paquete_ puede ser entregado por una _persona_ en un determ
 **Aclaración:** Para el cálculo del peso, el peso del paquete es despreciable.
 
 ### Algunos casos de prueba:
-1. El paquete de George que no está pago no puede ser llevado por Neo a la matrix.
-2. El paquete de George que sí está pago puede ser llevado por Jean a la matrix
-3. El paquete de George que sí está pago no puede ser llevado por Sara (que pesa 70kg) a Brooklyn si es que utiliza un camión con un acoplado .
-4. La entrega anterior puede hacerse si Sara usa una moto
+1. El paquete de George que no está pago no puede ser llevado por Neo a la matrix. (Listo)
+2. El paquete de George que sí está pago puede ser llevado por Jean a la matrix (Listo)
+3. El paquete de George que sí está pago no puede ser llevado por Sara (que pesa 70kg) a Brooklyn si es que utiliza un camión con un acoplado . (Listo)
+4. La entrega anterior puede hacerse si Sara usa una moto (LIsto)
 
 ### Para pensar:
 - Cuales son los polimorfismos?

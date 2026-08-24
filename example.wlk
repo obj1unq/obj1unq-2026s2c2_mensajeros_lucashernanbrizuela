@@ -9,33 +9,35 @@ object paquete {
 	method marcarQueEstaPago() {
 	   estaPagado = true
 	}
-	
+	 
 	method  sipuedeSerEntregadoPor_EnUnDeterminadoDestino_(mensajero,destino){
 	  if (estaPagado){
-		return destino.puedePasar(mensajero)
+      return destino.puedePasar(mensajero)
 	  }else{
-		return false
+      return false
 	  }
 	}
+
+  method estaPagado() = estaPagado 
 	
 }
 
 object puenteDeBrooklyn {
   method precio() {
-	return 150
+    return 150
   }
   method puedePasar(mensajero) {
-	return mensajero.peso() <= 1000
+    return mensajero.peso() <= 1000
   }
 }
 
 object laMatrix {
   method precio() {
-	return 500
+    return 500
   }
 
   method puedePasar(mensajero) {
-	return mensajero.puedeLlamar()
+    return mensajero.puedeLlamar()
   }
 }
 
@@ -97,11 +99,15 @@ object moto {
 
 object camion {
 
-	var acoplados = 1
+	var acoplados = 0
 
 	method peso() {
 		return 500 + (500 * acoplados)
 	}
+
+  method agregarACoplados() {
+    acoplados += 1
+  }
   
 }
 
